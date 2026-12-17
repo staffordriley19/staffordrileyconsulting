@@ -1,31 +1,29 @@
 # Stafford Riley Consulting Group
 
-> Financial management and analytical consulting for growing businesses, corporate finance teams, technology and healthcare organizations, government contractors, and staffing and recruiting partners.
+> Houston-based financial management consulting for growing businesses, corporate finance teams, technology and healthcare organizations, government contractors, and staffing and recruiting partners. Remote engagements may be considered across the United States.
 
-Website: https://staffordrileygroup.com/
-Contact: mark@srcg-gov.com
-Location: Houston, Texas, United States
-Contact method: Email. The business telephone number is intentionally not published on this website.
+## Business
 
-## Core services
+- Website: https://staffordrileygroup.com/
+- Contact: mark@srcg-gov.com
+- Location: Houston, Texas, United States
+- Contact method: Email. The business telephone number is intentionally not published on this website.
 
-- Fractional CFO and strategic finance support: https://staffordrileygroup.com/fractional-cfo.html
-- FP&A, budgeting, forecasting, and financial modeling: https://staffordrileygroup.com/fpa-consulting.html
-- Financial analyst and contract finance support: https://staffordrileygroup.com/financial-analyst-services.html
-- Government contractor and program finance support: https://staffordrileygroup.com/government-contractor-finance.html
-- Technology and healthcare IT finance: https://staffordrileygroup.com/technology-healthcare-finance.html
-- Staffing and recruiting partnerships: https://staffordrileygroup.com/staffing-recruiting-partners.html
+## Services
 
-## Engagements
-
-Potential engagement structures include fractional, interim, recurring, contract, and project-based consulting. Scope, availability, deliverables, commercial terms, and client requirements are reviewed before accepting an engagement.
+- [Fractional CFO and Strategic Finance](https://staffordrileygroup.com/fractional-cfo.html): Flexible financial leadership, cash-flow visibility, planning, reporting, and decision support for growing businesses.
+- [FP&A, Budgeting and Forecasting](https://staffordrileygroup.com/fpa-consulting.html): Budget development, reforecasting, variance analysis, scenario planning, financial modeling, and management reporting.
+- [Financial Analyst and Contract Support](https://staffordrileygroup.com/financial-analyst-services.html): Interim, project-based, and recurring financial analyst support.
+- [Government Contractor and Program Finance](https://staffordrileygroup.com/government-contractor-finance.html): Program finance, contract budgeting, cost analysis, EAC/ETC support, and financial reporting.
+- [Technology and Healthcare IT Finance](https://staffordrileygroup.com/technology-healthcare-finance.html): Technology portfolio finance, IT budgeting, resource analysis, and healthcare IT financial management.
+- [Staffing and Recruiting Partnerships](https://staffordrileygroup.com/staffing-recruiting-partners.html): Finance consulting capacity for staffing firms and recruiters supporting finance, technology, and government clients.
 
 ## Capabilities
 
 - Financial planning and analysis (FP&A)
 - Budget development and forecasting
 - Actual-to-budget and variance analysis
-- Cash flow projections and working capital visibility
+- Cash-flow projections and working-capital visibility
 - Financial modeling and scenario analysis
 - Management and executive reporting
 - Program and portfolio financial management
@@ -34,13 +32,17 @@ Potential engagement structures include fractional, interim, recurring, contract
 - Government contractor program finance, including EAC/ETC support where appropriate
 - Interim and contract financial analyst support
 
-## Customers and referral partners
+## Customers and Referral Partners
 
 Stafford Riley Consulting Group welcomes inquiries from small and growing businesses, corporate finance organizations, technology and healthcare organizations, government contractors and prime contractors, and finance/technology staffing and recruiting firms.
 
 Stafford Riley is a consulting provider, not a general-purpose staffing agency.
 
-## Experience and accuracy
+## Engagements
+
+Potential engagement structures include fractional, interim, recurring, contract, and project-based consulting. Scope, availability, deliverables, commercial terms, work location, and client requirements are reviewed before accepting an engagement.
+
+## Experience and Accuracy
 
 The homepage describes $300M+ individual leadership experience supporting a healthcare IT portfolio. This is professional experience of the firm's leadership and is not represented as Stafford Riley Consulting Group's corporate contract value or company past performance.
 
@@ -52,4 +54,4 @@ For inquiries, email mark@srcg-gov.com. Include the type of support needed, anti
 
 ## Sitemap
 
-https://staffordrileygroup.com/sitemap.xml
+- [XML Sitemap](https://staffordrileygroup.com/sitemap.xml)
